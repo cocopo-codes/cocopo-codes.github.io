@@ -1,7 +1,7 @@
 ---
 layout: single
 description: "Coco Poley's technical writing portfolio: clients including TinyMCE, WEX, Lumen Technologies, and Apple, plus articles on the Stack Overflow Blog, How-To Geek, DEV, and Panoply."
-title: "Work"
+title: "Writing"
 permalink: /tech-writing/
 author_profile: true
 ---
