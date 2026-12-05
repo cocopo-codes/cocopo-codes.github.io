@@ -1,15 +1,15 @@
 ---
 layout: single
-title: "Coco Poley: Technical Content Engineer for Developer Tools & APIs"
-description: "Coco Poley is a Madrid-based technical content engineer who writes developer tutorials, API documentation, and B2B content, and verifies AI-assisted content drawing on seven years of QA and data engineering and three years of technical content creation."
+title: "Coco Poley: Quality Engineer for Data and Software"
+description: "Coco Poley is a Madrid-based quality engineer with seven years in QA automation, data quality, and analytics engineering at Apple, FieldStack, and WEX, plus three years building and testing AI-assisted software and technical content."
 author_profile: true
 feature_row:
   - image_path: /images/IMG_2322.JPG
     alt: "A typewriter, illustrated by Coco Poley"
-    title: "Technical work"
+    title: "Technical writing"
     excerpt: "Developer tutorials, documentation, and B2B content for TinyMCE, the Stack Overflow Blog, How-To Geek, and more."
     url: "/tech-writing/"
-    btn_label: "See technical work"
+    btn_label: "See writing"
     btn_class: "btn--primary"
   - image_path: /images/HarleyandIvy.JPG
     alt: "Harley and Ivy, illustrated by Coco Poley"
@@ -22,78 +22,81 @@ feature_row:
     alt: "Gladiatrix, a poem by Coco Poley"
     title: "Poetry & creative"
     excerpt: "Poems published in Anodyne Magazine and All Your Poems, two self-published books, and a stack of zines."
-    url: "/creative/"
+    url: "/beyond-tech/"
     btn_label: "Explore creative work"
     btn_class: "btn--primary"
 ---
 
 
-<p class="lede">I write developer content, and have the QA discipline to prove it's correct.</p>
+<p class="lede">I test data and software until I trust it, and I can explain what I found to anyone.</p>
 
-[View my work](/tech-writing/){: .btn .btn--primary} [Get in touch](/services/#lets-work-together){: .btn .btn--inverse}
+[See my engineering work](/engineering/){: .btn .btn--primary} [View my resume](/resume/){: .btn .btn--inverse}
 
-<div class="in-short"><strong>In short</strong>Coco Poley is a technical content engineer in Madrid, Spain, who writes developer tutorials, API documentation, and B2B content for developer-tool and API companies, and verifies AI-assisted content by testing every code sample and API call, drawing on seven years in QA test automation and data engineering and three years in technical documentation and content.</div>
+<div class="in-short"><strong>In short</strong>Coco Poley is a quality engineer in Madrid, Spain, with seven years in QA test automation, data quality, and analytics engineering at Apple, FieldStack, and WEX. Coco built and maintained 1,500+ automated dbt tests in a payments company's data warehouse, led a QA team, and spoke at dbt Coalesce 2022. For the last three years Coco has built, tested, and documented software with AI tools, and is now looking for QA automation, data quality, and analytics engineering roles.</div>
 
 <div class="stat-band">
-  <div class="stat"><b>7 + 3 yrs</b><span>QA &amp; data engineering, then technical content</span></div>
-  <div class="stat"><b>100+</b><span>technical articles published</span></div>
-  <div class="stat"><b>50+</b><span>features &amp; essays</span></div>
-  <div class="stat"><b>12 hrs</b><span>for an article I planned to become Google's top-cited source</span></div>
+  <div class="stat"><b>1,500+</b><span>automated dbt tests in a payments data warehouse</span></div>
+  <div class="stat"><b>7 yrs</b><span>QA automation, data quality &amp; analytics engineering</span></div>
+  <div class="stat"><b>6</b><span>Agile data mart teams covered by my test suites</span></div>
+  <div class="stat"><b>3</b><span>QA engineers I led as team lead at WEX</span></div>
 </div>
 
-**Featured in:**
+**Where I've tested:**
 
 <ul class="badges">
-  <li><a href="https://www.tiny.cloud/blog/author/coco-poley/">TinyMCE Blog</a></li>
-  <li><a href="https://stackoverflow.blog/author/corissa-e-haury/">Stack Overflow Blog</a></li>
-  <li><a href="https://www.howtogeek.com/author/coco-poley/">How-To Geek</a></li>
-  <li><a href="https://www.themarysue.com/author/coco-poley/">The Mary Sue</a></li>
-  <li><a href="https://dev.to/itscocopo">DEV Community</a></li>
+  <li><a href="/engineering/#wex-data-quality">WEX (payments data)</a></li>
+  <li><a href="/engineering/#apple-iphone-7-launch">Apple</a></li>
+  <li><a href="/engineering/#fieldstack">FieldStack</a></li>
+  <li><a href="/speaking/">dbt Coalesce 2022</a></li>
+  <li><a href="https://github.com/cocopo-codes/">GitHub</a></li>
 </ul>
 
 ## What I do
 
 <div class="card-grid">
-  <div class="card"><h3>Technical content</h3><p>Developer blog posts and B2B thought leadership, built for search rankings and AI answer engines.</p><a class="more" href="/services/">Learn more →</a></div>
-  <div class="card"><h3>AI content quality</h3><p>I audit AI-assisted content like software: every code example tested, every API call validated.</p><a class="more" href="/services/">Learn more →</a></div>
-  <div class="card"><h3>Technical documentation</h3><p>API references, integration guides, quick starts, and troubleshooting docs developers can ship with.</p><a class="more" href="/services/">Learn more →</a></div>
-  <div class="card"><h3>Video &amp; voiceover</h3><p>Launch videos and demos, scripted and voiced by someone who can read the code being demoed.</p><a class="more" href="/speaking/">See videos →</a></div>
-  <div class="card"><h3>Editing &amp; consulting</h3><p>Documentation audits, style guides, review standards, and where AI fits in your content pipeline.</p><a class="more" href="/services/">Learn more →</a></div>
+  <div class="card"><h3>Data quality engineering</h3><p>dbt tests, ETL and warehouse testing at the source, transform, and output levels, on Snowflake, Redshift, PostgreSQL, and Oracle.</p><a class="more" href="/engineering/#wex-data-quality">See the work →</a></div>
+  <div class="card"><h3>Test automation</h3><p>Automated suites for REST and GraphQL APIs, web storefronts, and ecommerce flows, with Karate, Cucumber, Selenium, Ranorex, and Postman.</p><a class="more" href="/engineering/">See the work →</a></div>
+  <div class="card"><h3>AI-assisted engineering</h3><p>I build and test working apps with Claude Code, Cursor, and GitHub Copilot, and check what the AI produces against the real API.</p><a class="more" href="/engineering/#the-ontology-checker">See the work →</a></div>
+  <div class="card"><h3>QA leadership &amp; training</h3><p>Team lead for three QA engineers, and author of WEX's onboarding curriculum for incoming Data Quality Engineers.</p><a class="more" href="/engineering/#wex-qa-team-lead">See the work →</a></div>
 </div>
 
 ## Why it works
 
-<p class="pullquote">Most content writers can't verify what they publish. Most engineers don't have time to write. I've done both.</p>
+<p class="pullquote">Most testers can't explain what they found. Most writers can't prove what they wrote. I've done both.</p>
 
-After seven years of QA test automation and data engineering, then three years and 100+ technical articles for developer audiences, I know where AI-generated technical content quietly goes wrong. I use AI tools to move faster, and I bring the testing discipline that catches what they get wrong. Based in Madrid, working in European hours.
+I spent seven years writing tests for payments data, APIs, and storefronts, then three years writing for developers and building with AI. Both jobs come down to the same question: is this actually correct? I'm based in Madrid and work in European hours.
 
 ## Recent work
 
 <div class="card-grid">
-  <div class="card"><h3>Why your data needs a QA process</h3><p>Stack Overflow Blog: data quality is a QA problem, and the same testing-first mindset I bring to AI-generated content.</p><a class="more" href="https://stackoverflow.blog/2021/09/13/why-your-data-needs-a-qa-process/">Read it →</a></div>
-  <div class="card"><h3>Customize TinyMCE AI Quick Actions</h3><p>A hands-on React tutorial for enforcing content standards without building your own AI backend.</p><a class="more" href="https://www.tiny.cloud/blog/customize-tinymce-ai-quick-actions/">Read it →</a></div>
-  <div class="card"><h3>Humanity is what makes AI powerful</h3><p>Winner of DEV Community's 2025 New Year writing challenge: why AI makes human expertise more valuable.</p><a class="more" href="https://dev.to/tinymce/humanity-is-what-makes-ai-powerful-predicting-2025-2kge">Read it →</a></div>
+  <div class="card"><h3>Finding common ground: dbt at the enterprise</h3><p>My Coalesce 2022 talk on how dbt helped WEX modernize its enterprise data platform, and why QA, analysts, and engineers all asked for it.</p><a class="more" href="https://www.youtube.com/watch?v=itcp28mup3c">Watch it →</a></div>
+  <div class="card"><h3>Why your data needs a QA process</h3><p>Stack Overflow Blog: data quality is a QA problem, and here's how testing fits into data engineering.</p><a class="more" href="https://stackoverflow.blog/2021/09/13/why-your-data-needs-a-qa-process/">Read it →</a></div>
+  <div class="card"><h3>dbt test examples</h3><p>An open repo of dbt test examples I wrote in 2021 to train colleagues when there were few online.</p><a class="more" href="https://github.com/cocopo-codes/dbtTestExamples">See the repo →</a></div>
 </div>
 
 ## What people say
 
-<p class="pullquote">"Coco brings some very powerful tools to the content generating table. … Her writing can be deep and academic, witty, or strategic, depending on the need."</p>
-<p class="pullquote-cite"><strong>Jeffrey Howland</strong>, Dream Local Digital</p>
+<p class="pullquote">"Coco was always a very kind, committed and competent professional during this whole time. It was a pleasure to work with her! Any team that has Coco as a member is a lucky team!"</p>
+<p class="pullquote-cite"><strong>Hugo Deiro</strong>, WEX, Inc.</p>
 
 <div class="quote-grid">
   <figure>"One of the many things that impressed me with Coco was how she is able to help architects and developers to think differently about problems, and by doing so generate creative solutions."<figcaption><strong>Bridget McAndrew</strong>, Lumen Technologies</figcaption></figure>
-  <figure>"Coco was always a very kind, committed and competent professional during this whole time. It was a pleasure to work with her! Any team that has Coco as a member is a lucky team!"<figcaption><strong>Hugo Deiro</strong>, WEX, Inc.</figcaption></figure>
+  <figure>"Coco brings some very powerful tools to the content generating table. … Her writing can be deep and academic, witty, or strategic, depending on the need."<figcaption><strong>Jeffrey Howland</strong>, Dream Local Digital</figcaption></figure>
 </div>
+
+## I also write
+
+I've published 100+ technical articles for developer audiences, and I still take on technical writing, documentation, and AI content verification work. [See my writing →](/tech-writing/) or [freelance services →](/services/)
 
 ## Beyond tech
 
-I write across pop culture and poetry, and I illustrate too.
+I write about pop culture, write poetry, and illustrate.
 
 {% include feature_row %}
 
 <div class="cta-band">
-  <h2>Let's work together</h2>
-  <p>Need documentation, developer-focused blog posts, training materials, or ghostwriting? I'm taking on monthly retainers and individual projects.</p>
-  <a class="btn" href="/services/#lets-work-together">Tell me about your project</a>
-  <p>Or email <a href="mailto:coco_writes@icloud.com">coco_writes@icloud.com</a></p>
+  <h2>Hiring for QA or data quality?</h2>
+  <p>I'm looking for QA automation, data quality, and analytics engineering roles in Madrid or remote across Europe. I'm also open to regular travel to another office.</p>
+  <a class="btn" href="mailto:coco_writes@icloud.com">Email me</a>
+  <p>Or read <a href="/resume/">my resume</a> and find me on <a href="https://www.linkedin.com/in/cocowrites/">LinkedIn</a>.</p>
 </div>

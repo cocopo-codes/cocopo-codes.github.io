@@ -23,8 +23,12 @@ gem "just-the-docs"
 gem 'tzinfo', '>= 1', '< 3'
 gem 'tzinfo-data'
 
-# Performance-booster for watching directories on Windows
-gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
+# Performance-booster for watching directories on Windows.
+# Optional: wdm 0.1.1 doesn't build on Ruby 3.x, and Jekyll works without it.
+# Opt in with `bundle config set --local with windows_watch`.
+group :windows_watch, optional: true do
+  gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
+end
 
 # Lock `http_parser.rb` gem to `v0.6.x` on JRuby builds since newer versions of the gem
 # do not have a Java counterpart.

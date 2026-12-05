@@ -1,11 +1,13 @@
 # Coco Poley
 
-> Coco Poley is a technical content engineer based in Madrid, Spain. Coco writes developer tutorials, API documentation, and B2B content for developer-tool and API companies, and verifies AI-assisted technical content by testing code samples and API calls, drawing on seven years in QA test automation and data engineering (2016–2023) and three years in technical documentation and content. Coco also writes pop culture features and poetry, and illustrates.
+> Coco Poley is a quality engineer based in Madrid, Spain, with seven years in QA test automation, data quality, and analytics engineering (2016–2023) at Apple, FieldStack, and WEX, including 1,500+ automated dbt tests in a payments data warehouse and a dbt Coalesce 2022 talk. Since 2023 Coco has built, tested, and documented software with AI tools and written technical content for developer audiences. Coco is looking for QA automation, data quality, and analytics engineering roles, and also writes pop culture features and poetry, and illustrates.
 
-Contact: coco_writes@icloud.com. Available for monthly retainers and individual projects, working in European hours.
+Contact: coco_writes@icloud.com. Open to QA automation, data quality, and analytics engineering roles in Madrid or remote in Europe; also available for freelance technical writing. Works in European hours.
 
 ## Professional work
 
+- [Engineering](https://cocopo-codes.github.io/engineering/): QA automation, data quality, and analytics engineering case studies (WEX, Apple, FieldStack), the Ontology Checker, and GitHub projects
+- [Resume](https://cocopo-codes.github.io/resume/)
 - [Work and clients](https://cocopo-codes.github.io/tech-writing/): TinyMCE, WEX, Lumen Technologies, Apple, FieldStack, Stack Overflow, How-To Geek; full article lists
 - [Services](https://cocopo-codes.github.io/services/): technical content, AI content quality and verification, technical documentation, video scripting and voiceover, editing and consulting, DEI content; process and FAQs
 - [Speaking and video](https://cocopo-codes.github.io/speaking/): Coalesce 2022 dbt talk, TinyMCE launch videos, WEX Pride DEI webinars
@@ -23,6 +25,7 @@ Contact: coco_writes@icloud.com. Available for monthly retainers and individual 
 
 ## Creative work
 
+- [Beyond tech](https://cocopo-codes.github.io/beyond-tech/)
 - [Pop culture writing](https://cocopo-codes.github.io/pop-culture/)
 - [Poetry and creative writing](https://cocopo-codes.github.io/creative/)
 - [Zines and books](https://cocopo-codes.github.io/books/)

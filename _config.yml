@@ -19,9 +19,9 @@ locale                   : "en-US"
 rtl                      : # true, false (default) # turns direction of the page into right to left for RTL languages
 title                    : "Coco Poley's Portfolio"
 title_separator          : "-"
-subtitle                 : "Technical content engineer & writer"
+subtitle                 : "Quality engineer for data & software"
 name                     : "Coco Poley"
-description              : "Portfolio of Coco Poley, a Madrid-based technical content writer and SEO/AEO specialist who also writes pop culture, poetry, and makes zines and illustrations."
+description              : "Portfolio of Coco Poley, a Madrid-based quality engineer with seven years in QA automation, data quality, and analytics engineering, who also writes technical content, pop culture, and poetry, and makes zines and illustrations."
 url                      : "https://cocopo-codes.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "cocopo-codes/cocopo-codes.github.io"
@@ -116,7 +116,7 @@ analytics:
 author:
   name             : "Coco Poley"
   avatar           : "/images/coco-poley-headshot.jpg"
-  bio              : "Technical content writer, SEO/AEO specialist, poet, and illustrator."
+  bio              : "Quality engineer for data and software. Also a technical writer, poet, and illustrator."
   location         : "Madrid, Spain"
   links:
     - label: "BlueSky"
