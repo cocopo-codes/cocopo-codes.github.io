@@ -63,7 +63,11 @@ Quality engineer with seven years in QA automation, data quality, and analytics 
 
 - Engineered and maintained 1,500+ automated dbt regression tests in the primary data warehouse for payments and ecommerce data.
 - Built automated test suites at the source, transform, and output levels for six Agile data mart teams covering risk, revenue, and marketing data.
-- Built Python test automation suites for cross-database ETL testing in Jupyter.
+- Built the data tests into GitHub pipelines as required checks gating pull request approval.
+- Caught 300+ data defects in two years and cut manual testing time by 75%.
+- Built Python test automation suites in Jupyter for cross-database ETL testing, reconciling data from source systems through to Tableau dashboards.
+- Reconciled migrated data against legacy Oracle and Redshift sources during the move to Snowflake.
+- Advised the risk analysts who owned financial reports on when to hold a report, and presented variances when a report could not wait.
 - Wrote the onboarding curriculum for incoming Data Quality Engineers, growing the internal training library by 200%.
 
 ### Software QA Engineer II and QA Team Lead

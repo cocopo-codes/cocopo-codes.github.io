@@ -32,13 +32,13 @@ feature_row:
 
 [See my engineering work](/engineering/){: .btn .btn--primary} [View my resume](/resume/){: .btn .btn--inverse}
 
-<div class="in-short"><strong>In short</strong>Coco Poley is a quality engineer in Madrid, Spain, with seven years in QA test automation, data quality, and analytics engineering at Apple, FieldStack, and WEX. Coco built and maintained 1,500+ automated dbt tests in a payments company's data warehouse, led a QA team, and spoke at dbt Coalesce 2022. For the last three years Coco has built, tested, and documented software with AI tools, and is now looking for QA automation, data quality, and analytics engineering roles.</div>
+<div class="in-short"><strong>In short</strong>Coco Poley is a quality engineer in Madrid, Spain, with seven years in QA test automation, data quality, and analytics engineering at Apple, FieldStack, and WEX. Coco built and maintained 1,500+ automated dbt tests in a payments company's data warehouse, caught 300+ data defects in two years, helped verify a migration from Oracle and Redshift to Snowflake, led a QA team, and spoke at dbt Coalesce 2022. For the last three years Coco has built, tested, and documented software with AI tools, and is now looking for QA automation, data quality, and analytics engineering roles.</div>
 
 <div class="stat-band">
   <div class="stat"><b>1,500+</b><span>automated dbt tests in a payments data warehouse</span></div>
   <div class="stat"><b>7 yrs</b><span>QA automation, data quality &amp; analytics engineering</span></div>
-  <div class="stat"><b>6</b><span>Agile data mart teams covered by my test suites</span></div>
-  <div class="stat"><b>3</b><span>QA engineers I led as team lead at WEX</span></div>
+  <div class="stat"><b>300+</b><span>data defects caught in two years at WEX</span></div>
+  <div class="stat"><b>75%</b><span>less time spent on manual data testing</span></div>
 </div>
 
 **Where I've tested:**
@@ -54,7 +54,7 @@ feature_row:
 ## What I do
 
 <div class="card-grid">
-  <div class="card"><h3>Data quality engineering</h3><p>dbt tests, ETL and warehouse testing at the source, transform, and output levels, on Snowflake, Redshift, PostgreSQL, and Oracle.</p><a class="more" href="/engineering/#wex-data-quality">See the work →</a></div>
+  <div class="card"><h3>Data quality engineering</h3><p>dbt tests, ETL and warehouse testing at the source, transform, and output levels, and migration reconciliation across Snowflake, Redshift, PostgreSQL, and Oracle.</p><a class="more" href="/engineering/#wex-data-quality">See the work →</a></div>
   <div class="card"><h3>Test automation</h3><p>Automated suites for REST and GraphQL APIs, web storefronts, and ecommerce flows, with Karate, Cucumber, Selenium, Ranorex, and Postman.</p><a class="more" href="/engineering/">See the work →</a></div>
   <div class="card"><h3>AI-assisted engineering</h3><p>I build and test working apps with Claude Code, Cursor, and GitHub Copilot, and check what the AI produces against the real API.</p><a class="more" href="/engineering/#the-ontology-checker">See the work →</a></div>
   <div class="card"><h3>QA leadership &amp; training</h3><p>Team lead for three QA engineers, and author of WEX's onboarding curriculum for incoming Data Quality Engineers.</p><a class="more" href="/engineering/#wex-qa-team-lead">See the work →</a></div>

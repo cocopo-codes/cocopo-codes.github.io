@@ -12,13 +12,13 @@ author_profile: true
 <div class="in-short"><strong>In short</strong>Coco Poley worked in QA test automation, data quality, and analytics engineering from 2016 to 2023 at Apple, FieldStack, and WEX, testing payments data, APIs, ecommerce storefronts, and point-of-sale software. Since 2023 Coco has built and tested AI-assisted apps and tools while working in technical content.</div>
 
 <div class="stat-band">
-  <div class="stat"><b>1,500+</b><span>automated dbt regression tests</span></div>
+  <div class="stat"><b>1,500+</b><span>automated dbt tests, run as required checks on every pull request</span></div>
+  <div class="stat"><b>300+</b><span>data defects caught in two years at WEX</span></div>
+  <div class="stat"><b>75%</b><span>less time spent on manual data testing</span></div>
   <div class="stat"><b>250</b><span>automated Ranorex tests for partner storefronts</span></div>
-  <div class="stat"><b>20+</b><span>languages covered in Apple's iPhone 7 launch suite</span></div>
-  <div class="stat"><b>8</b><span>AI-built demo apps, public on GitHub</span></div>
 </div>
 
-**Tools I've used in production:** dbt, Snowflake, Redshift, PostgreSQL, Oracle, Airflow, Fivetran, Qlik, Python, Jupyter, SQL, Java, Karate, Cucumber, Selenium, Ranorex, Postman, qTest, Git, Claude Code, Cursor, GitHub Copilot.
+**Tools I've used in production:** dbt, Snowflake, Redshift, PostgreSQL, Oracle, Airflow, Fivetran, Qlik, Python, Jupyter, SQL, Tableau, Java, Karate, Cucumber, Selenium, Ranorex, Postman, qTest, Git, Claude Code, Cursor, GitHub Copilot.
 
 [Read my resume](/resume/){: .btn .btn--primary} [See my GitHub](https://github.com/cocopo-codes/){: .btn .btn--inverse}
 
@@ -30,10 +30,29 @@ author_profile: true
 
 WEX is a payments company, so every number in its data warehouse is money. I built automated test suites at the source, transform, and output levels for six Agile data mart teams covering risk, revenue, and marketing data.
 
+**The problem.** Much of the source data started life as spreadsheets that people maintained by hand, then got split into critical columns when it became database tables. Numbers drifted between the source and the transformation, and again between transformation and loading. Risk analytics and revenue reports were where it showed up most, and those reports go to people who make decisions with them.
+
+**What I built.**
+
 - Engineered and maintained **1,500+ automated dbt regression tests** in the primary data warehouse.
-- Built Python test suites in Jupyter for cross-database ETL testing.
-- Moved into analytics engineering: built dbt models for data marts in Snowflake, ingestion from AWS, FTP, Oracle, and PostgreSQL with Qlik and Fivetran, and Airflow DAGs for deployment.
+- Built the data tests into the team's GitHub pipelines as **required checks**, so a pull request couldn't be approved until the tests passed.
+- Built Python test suites in Jupyter for cross-database ETL testing, reconciling numbers from the source systems all the way through to the Tableau dashboards people read.
+
+**The Snowflake migration.** WEX moved its data from Oracle and Redshift to Snowflake while I was there. The dbt tests covered everything in Snowflake, but a test can only tell you the new warehouse agrees with itself. So I reached back into Redshift and Oracle to reconcile the migrated numbers against the legacy sources before anyone relied on them.
+
+**When the numbers didn't match.** My standing recommendation was to hold a financial report until it was accurate again. I explained each failure to the risk analysts who owned and submitted those reports, in terms they could take to their own stakeholders. When a report was too important to hold, we presented it with the variances shown on slides in the reporting meeting, so nobody read a wrong number as a right one.
+
+**Protecting the data.** The data was financial and confidential, so I always protected it with role-based access. People saw only the data their role required.
+
+**Results.**
+
+- **300+ defects caught in two years**, before they reached the reports people used.
+- **75% less manual testing time** once the automated suites took over regression checks.
 - Wrote the onboarding curriculum for new Data Quality Engineers, growing the internal training library by 200%.
+
+**Then analytics engineering.** In 2022 I moved into analytics engineering: built dbt models for data marts in Snowflake, ingestion from AWS, FTP, Oracle, and PostgreSQL with Qlik and Fivetran, and Airflow DAGs for deployment.
+
+I can't share specifics because the data is proprietary, but I'm happy to talk through the approach. I also [spoke about this work at dbt Coalesce 2022](#coalesce).
 
 ### WEX: QA team lead {#wex-qa-team-lead}
 
